@@ -50,7 +50,6 @@ OSpiderX is an internal link-crawler suite that maps a website using iterative b
 ./OSpiderX --url https://example.com --js --subdomains --sitemap
 ./OSpiderX --url https://example.com --rate 2 --no-robots
 ./OSpiderX --self-test
-./OSpiderX --help
 ```
 
 ---
